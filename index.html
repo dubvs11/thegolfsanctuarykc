@@ -131,6 +131,26 @@
     border-radius: 50%;
   }
 
+  /* ── COMING SOON BANNER ── */
+  .coming-soon {
+    position: relative;
+    font-family: 'Titan One', sans-serif;
+    font-size: clamp(2rem, 5.5vw, 4.2rem);
+    line-height: 1.1;
+    color: var(--gold-light);
+    letter-spacing: 0.02em;
+    margin: 0 auto 2.5rem;
+    max-width: 1000px;
+    opacity: 0;
+    animation: fadeUp 0.9s 0.1s ease forwards;
+  }
+  .coming-soon span {
+    display: block;
+    font-size: 0.6em;
+    color: var(--cream);
+    margin-top: 0.5rem;
+  }
+
   .hero-eyebrow {
     position: relative;
     font-family: 'Cinzel', serif;
@@ -1105,6 +1125,8 @@
 <div class="hero">
   <div class="hero-bg"></div>
   <div class="hero-lines"></div>
+
+  <h2 class="coming-soon">COMING SOON TO OVERLAND PARK IN JANUARY<span>NEAR 105th &amp; METCALF</span></h2>
 
   <div class="hero-eyebrow">Your Own Country Club</div>
 
